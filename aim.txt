@@ -1,1 +1,5 @@
-**
+this is a project to predict and help in early detection of kidney disease
+it contains three main parts
+ frontend - react +vite
+ backend - expressjs
+ kdeds llm -python
