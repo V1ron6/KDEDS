@@ -10,10 +10,12 @@ Kidney-domain LLM service for early detection decision support.
 - Fine-tuning starter scripts for future upgrades
 
 ## Quick start (Windows PowerShell)
+Requires Python `3.10-3.12` (Python 3.14 is not supported by PyTorch yet).
+
 1. Create and activate virtual environment:
 
 ```powershell
-python -m venv .venv
+py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
