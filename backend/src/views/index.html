@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KEDS Backend Status</title>
+    <style>
+      :root {
+        --bg1: #0f2027;
+        --bg2: #203a43;
+        --bg3: #2c5364;
+        --glass: rgba(255, 255, 255, 0.13);
+        --glass-strong: rgba(255, 255, 255, 0.2);
+        --line: rgba(255, 255, 255, 0.28);
+        --text: #f4faf6;
+        --muted: #d2e7da;
+        --ok: #7dffbe;
+        --chip: rgba(12, 35, 28, 0.35);
+      }
+      body {
+        margin: 0;
+        font-family: "Trebuchet MS", "Segoe UI", Tahoma, sans-serif;
+        min-height: 100vh;
+        background: linear-gradient(130deg, var(--bg1), var(--bg2), var(--bg3));
+        color: var(--text);
+        overflow-x: hidden;
+      }
+      body::before,
+      body::after {
+        content: "";
+        position: fixed;
+        border-radius: 999px;
+        filter: blur(10px);
+        z-index: 0;
+        pointer-events: none;
+      }
+      body::before {
+        width: 360px;
+        height: 360px;
+        left: -120px;
+        top: -80px;
+        background: rgba(100, 255, 218, 0.16);
+      }
+      body::after {
+        width: 420px;
+        height: 420px;
+        right: -120px;
+        bottom: -140px;
+        background: rgba(61, 174, 233, 0.17);
+      }
+      .wrap {
+        position: relative;
+        z-index: 1;
+        max-width: 980px;
+        margin: 48px auto;
+        padding: 0 18px;
+      }
+      .card {
+        background: var(--glass);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 28px;
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        box-shadow: 0 20px 45px rgba(3, 12, 20, 0.35);
+      }
+      h1 {
+        margin: 0 0 10px 0;
+        font-size: 2rem;
+        letter-spacing: 0.02em;
+      }
+      p {
+        margin: 0 0 18px 0;
+        color: var(--muted);
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 12px;
+        border-radius: 999px;
+        background: var(--chip);
+        border: 1px solid var(--line);
+        margin-bottom: 16px;
+        font-size: 0.9rem;
+      }
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        background: var(--ok);
+        box-shadow: 0 0 10px var(--ok);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 14px;
+        margin-bottom: 18px;
+      }
+      .item {
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 14px;
+        background: var(--glass-strong);
+        backdrop-filter: blur(4px);
+      }
+      .label {
+        font-size: 0.74rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--muted);
+      }
+      .value {
+        margin-top: 6px;
+        font-size: 1.02rem;
+        font-weight: 600;
+        word-break: break-word;
+      }
+      .ok {
+        color: var(--ok);
+      }
+      .warn {
+        color: #ffd58a;
+      }
+      .endpoints {
+        margin-top: 14px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .endpoints a {
+        color: #ecfff4;
+        text-decoration: none;
+        padding: 8px 12px;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.08);
+      }
+      .endpoints a:hover {
+        background: rgba(255, 255, 255, 0.16);
+      }
+      @media (max-width: 640px) {
+        .wrap {
+          margin: 26px auto;
+        }
+        .card {
+          padding: 18px;
+        }
+        h1 {
+          font-size: 1.55rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <div class="badge"><span class="dot"></span>Live Service Monitor</div>
+        <h1>KEDS Backend Server Status</h1>
+        <p>Live server health information generated at request time.</p>
+
+        <div class="grid">
+          <div class="item">
+            <div class="label">Server</div>
+            <div class="value ok">__SERVER_STATUS__</div>
+          </div>
+          <div class="item">
+            <div class="label">Current Time (UTC)</div>
+            <div class="value">__TIME__</div>
+          </div>
+          <div class="item">
+            <div class="label">Uptime</div>
+            <div class="value">__UPTIME__ seconds</div>
+          </div>
+          <div class="item">
+            <div class="label">Environment</div>
+            <div class="value">__NODE_ENV__</div>
+          </div>
+          <div class="item">
+            <div class="label">LLM Connection</div>
+            <div class="value __LLM_STATUS_CLASS__">__LLM_STATUS__</div>
+          </div>
+          <div class="item">
+            <div class="label">LLM Status Code</div>
+            <div class="value">__LLM_STATUS_CODE__</div>
+          </div>
+          <div class="item">
+            <div class="label">LLM Latency</div>
+            <div class="value">__LLM_LATENCY__ ms</div>
+          </div>
+          <div class="item">
+            <div class="label">LLM URL</div>
+            <div class="value">__LLM_URL__</div>
+          </div>
+          <div class="item">
+            <div class="label">LLM Error</div>
+            <div class="value">__LLM_ERROR__</div>
+          </div>
+        </div>
+
+        <div class="endpoints">
+          <a href="/health">/health</a>
+          <a href="/serverhealth">/serverhealth</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

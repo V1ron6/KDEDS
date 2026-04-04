@@ -2,6 +2,32 @@ import axios from "axios";
 
 import { env } from "../config/env.js";
 
+export const getLlmHealthStatus = async () => {
+  const started = Date.now();
+
+  try {
+    const response = await axios.get(`${env.llmServiceUrl}/health`, {
+      timeout: Math.min(env.llmTimeoutMs, 5000),
+    });
+
+    return {
+      configured_url: env.llmServiceUrl,
+      reachable: response.status >= 200 && response.status < 300,
+      status_code: response.status,
+      response_time_ms: Date.now() - started,
+      error: null,
+    };
+  } catch (error) {
+    return {
+      configured_url: env.llmServiceUrl,
+      reachable: false,
+      status_code: error?.response?.status || null,
+      response_time_ms: null,
+      error: error?.code || error?.message || "llm_unreachable",
+    };
+  }
+};
+
 export const askKidneyLlm = async (question, patientContext = {}) => {
   try {
     const response = await axios.post(
