@@ -1,0 +1,126 @@
+[
+  {
+    "question": "What are common early signs of chronic kidney disease?",
+    "answer": "Early signs can be subtle and non-specific, such as fatigue, mild ankle swelling, nocturia, reduced appetite, nausea, or itching. These symptoms alone are not diagnostic. Kidney evaluation usually includes blood pressure, serum creatinine with eGFR, and urine albumin testing."
+  },
+  {
+    "question": "Who should get screened for kidney disease?",
+    "answer": "People with diabetes, hypertension, cardiovascular disease, obesity, older age, family history of kidney disease, or long-term nephrotoxic medication exposure are generally considered higher risk and often benefit from periodic screening under clinician guidance."
+  },
+  {
+    "question": "What tests are used for kidney screening?",
+    "answer": "Common screening tests include blood pressure measurement, serum creatinine with eGFR, and urine albumin-to-creatinine ratio. Urinalysis and electrolyte panels may be added based on clinical context."
+  },
+  {
+    "question": "Is one abnormal kidney test enough to diagnose CKD?",
+    "answer": "Not usually. CKD is defined by persistent abnormalities over time. Repeat testing and clinical interpretation are often needed to confirm chronicity and identify cause."
+  },
+  {
+    "question": "What is eGFR?",
+    "answer": "eGFR is an estimate of kidney filtration capacity calculated from serum creatinine and patient factors. It helps stage kidney function trends, but interpretation should consider context such as age, muscle mass, and acute illness."
+  },
+  {
+    "question": "What does urine albumin indicate?",
+    "answer": "Urine albumin can reflect kidney damage risk, especially in diabetes and hypertension. Persistent albuminuria is an important marker for progression and cardiovascular risk."
+  },
+  {
+    "question": "Can CKD progress without symptoms?",
+    "answer": "Yes. CKD can remain asymptomatic in early stages. This is why routine screening in at-risk populations is important."
+  },
+  {
+    "question": "How does diabetes affect kidneys?",
+    "answer": "Long-term high glucose can damage kidney microvasculature and increase albumin leakage. Good glycemic control, blood pressure control, and regular kidney monitoring can lower progression risk."
+  },
+  {
+    "question": "How does high blood pressure affect kidneys?",
+    "answer": "Persistent hypertension can damage kidney blood vessels and accelerate filtration decline. Blood pressure management is a key strategy in kidney protection."
+  },
+  {
+    "question": "Can lifestyle changes help prevent CKD progression?",
+    "answer": "Lifestyle changes can help: reduce sodium intake as advised, stop smoking, exercise regularly, maintain healthy weight, and follow treatment plans for blood pressure and diabetes."
+  },
+  {
+    "question": "Should I stop my medicines if I worry about kidneys?",
+    "answer": "Do not stop prescribed medicines without clinician advice. Medication changes should be individualized, especially in people with kidney impairment."
+  },
+  {
+    "question": "Are NSAIDs harmful to kidneys?",
+    "answer": "Frequent or high-dose NSAID use can increase kidney risk in susceptible individuals. Patients with CKD or high-risk conditions should discuss pain management options with clinicians."
+  },
+  {
+    "question": "What is the difference between AKI and CKD?",
+    "answer": "AKI is a sudden decline in kidney function over hours to days, while CKD is chronic impairment over months or longer. AKI may recover, but it can also increase future CKD risk."
+  },
+  {
+    "question": "When should kidney symptoms be considered urgent?",
+    "answer": "Urgent symptoms include severe shortness of breath, chest pain, confusion, very low urine output, severe persistent vomiting, or significant blood in urine. Seek immediate medical care in these situations."
+  },
+  {
+    "question": "Does family history matter for CKD risk?",
+    "answer": "Yes. Family history of kidney disease can increase risk and supports earlier or more regular screening discussions with clinicians."
+  },
+  {
+    "question": "What is albumin-to-creatinine ratio used for?",
+    "answer": "The urine albumin-to-creatinine ratio helps detect and quantify albuminuria. It is useful for risk stratification and monitoring kidney disease progression."
+  },
+  {
+    "question": "Can dehydration harm kidneys?",
+    "answer": "Severe or prolonged dehydration can reduce kidney perfusion and contribute to acute kidney injury. Adequate hydration is important, especially during illness and heat exposure."
+  },
+  {
+    "question": "Can obesity increase kidney disease risk?",
+    "answer": "Yes. Obesity is associated with increased CKD risk and can worsen hypertension and diabetes, both of which affect kidney outcomes."
+  },
+  {
+    "question": "Why is blood pressure control emphasized in CKD?",
+    "answer": "Blood pressure control is one of the strongest interventions to reduce kidney progression and cardiovascular complications in at-risk patients."
+  },
+  {
+    "question": "Can kidney disease affect heart risk?",
+    "answer": "Yes. CKD is strongly linked to higher cardiovascular risk. Kidney and heart risk management are often coordinated in long-term care."
+  },
+  {
+    "question": "What role does urinalysis play in kidney evaluation?",
+    "answer": "Urinalysis can detect blood, protein, and signs of infection or inflammation. It is a common and useful first-line test in kidney assessment."
+  },
+  {
+    "question": "Do all people with CKD need dialysis?",
+    "answer": "No. Many patients do not progress to kidney failure, especially when risk factors are managed early and consistently."
+  },
+  {
+    "question": "What is the purpose of nephrology referral?",
+    "answer": "Nephrology referral helps with detailed cause evaluation, progression risk management, advanced CKD complications, and long-term care planning."
+  },
+  {
+    "question": "Can smoking affect kidney health?",
+    "answer": "Yes. Smoking is associated with vascular and kidney harm and can worsen progression risk. Smoking cessation is strongly recommended."
+  },
+  {
+    "question": "What does 'silent progression' mean in CKD?",
+    "answer": "Silent progression means kidney function may decline without obvious symptoms. Lab-based monitoring is often the earliest way to detect change."
+  },
+  {
+    "question": "Can recurrent kidney stones affect long-term kidney function?",
+    "answer": "Recurrent stones, especially with obstruction or repeated infection, can contribute to long-term kidney damage risk in some patients."
+  },
+  {
+    "question": "How often should high-risk patients check kidney function?",
+    "answer": "Frequency depends on risk profile and prior results. Many high-risk patients benefit from periodic monitoring as advised by clinicians, with closer follow-up if abnormalities are present."
+  },
+  {
+    "question": "Can CKD cause anemia?",
+    "answer": "Yes. CKD can contribute to anemia through reduced erythropoietin pathways, especially in more advanced stages. Evaluation and management should be clinician-directed."
+  },
+  {
+    "question": "Why should severe vomiting be taken seriously in kidney patients?",
+    "answer": "Severe vomiting can cause dehydration and electrolyte imbalance, which may worsen kidney function and require urgent medical review."
+  },
+  {
+    "question": "Can high potassium be related to kidney problems?",
+    "answer": "Reduced kidney function can impair potassium excretion, leading to elevated potassium in some patients. This can be serious and requires prompt clinical management."
+  },
+  {
+    "question": "What is the assistant's role in kidney disease support?",
+    "answer": "The assistant provides educational information, encourages appropriate screening and follow-up, and flags potential urgency, but it does not diagnose or replace licensed medical care."
+  }
+]
