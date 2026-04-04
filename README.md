@@ -211,3 +211,6 @@ Phase 5: Hardening
 3. Build dTion baseline model pipeline and inference endpoint.
 4. Wire backend to KDEDS_LLM and return unified assessment payload.
 5. Add integration tests for full request flow.
+
+
+## PURELY MADE UP OF OLD CODES AND GPT-5.3 CODES
