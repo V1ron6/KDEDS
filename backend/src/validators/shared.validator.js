@@ -33,12 +33,14 @@ export const baseAssessmentValidators = [
     .isObject()
     .withMessage("labs must be an object"),
   body("labs.egfr")
-    .optional()
+    .customSanitizer((value) => (typeof value === "string" && value.trim() === "" ? null : value))
+    .optional({ values: "null" })
     .isFloat({ min: 0, max: 200 })
     .withMessage("labs.egfr must be a number between 0 and 200")
     .toFloat(),
   body("labs.uacr")
-    .optional()
+    .customSanitizer((value) => (typeof value === "string" && value.trim() === "" ? null : value))
+    .optional({ values: "null" })
     .isFloat({ min: 0, max: 10000 })
     .withMessage("labs.uacr must be a number between 0 and 10000")
     .toFloat(),
@@ -53,9 +55,9 @@ export const assessmentValidators = [
   body("question")
     .optional()
     .isString()
+    .trim()
     .isLength({ min: 4, max: 600 })
-    .withMessage("question must be a string between 4 and 600 characters")
-    .trim(),
+    .withMessage("question must be a string between 4 and 600 characters"),
 ];
 
 export const riskValidators = [...baseAssessmentValidators];

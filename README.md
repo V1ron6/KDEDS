@@ -17,8 +17,8 @@ Important: this project is a decision-support platform and must not be presented
 ## 2. Repository Structure
 
 - aim.txt: initial problem statement
-- backend/: Node/Express service layer (currently scaffold stage)
-- frontend/: React + Vite client app (currently scaffold stage)
+- backend/: Node/Express service layer (risk scoring + LLM orchestration, tested)
+- frontend/: React + Vite client app (assessment form, cited guidance)
 - dTion/: detection/modeling module (currently scaffold stage)
 - KDEDS_LLM/: implemented LLM submodule with retrieval + generation API
 
@@ -33,9 +33,12 @@ Important: this project is a decision-support platform and must not be presented
 - Fine-tuning starter scripts (LoRA path)
 - Seed kidney knowledge base document
 
+### Added 2026-11-28
+- Verified-source knowledge base with citations; unverified legacy text moved to KDEDS_LLM/data/legacy_unverified (not indexed)
+- LLM tests (pytest) and backend tests (node --test); dependency audit clean
+- Fixed: missing labs scored as eGFR 0, top factors dropped lab signals, empty lab fields sent as 0
+
 ### Pending
-- Backend service scaffold and integration endpoint
-- Frontend app scaffold and user workflow screens
 - Detection model pipeline in dTion module
 - End-to-end orchestration across all modules
 - Automated tests and CI pipeline
@@ -49,33 +52,31 @@ Purpose:
 
 Key files:
 - KDEDS_LLM/Outline/combined_outline.md
-- KDEDS_LLM/src/build_index.py
+- KDEDS_LLM/src/kb.py (loader + validation)
+- KDEDS_LLM/src/build_index.py (KB validator)
 - KDEDS_LLM/src/llm_engine.py
 - KDEDS_LLM/src/api.py
 - KDEDS_LLM/src/prepare_dataset.py
 - KDEDS_LLM/src/fine_tune.py
 
 Behavior:
-- Builds retrieval index from knowledge-base content
-- Retrieves top-k relevant chunks for each question
-- Generates an answer via instruction model
-- Detects high-risk emergency wording and escalates
-- Returns structured response with disclaimer
+- Loads a verified knowledge base (KDEDS_LLM/data/kb): 38 paraphrased passages, each tied to one of 7 registered sources (NIDDK, CDC, National Kidney Foundation, KDIGO 2024)
+- Retrieves top-k passages with TF-IDF and returns them with numbered citations (title, publisher, URL, locator)
+- Default answers are extractive, so they only contain verified text; an optional generator may summarise them but is rejected if it adds numbers or drops citations
+- Says so when no verified source matches, instead of guessing
+- Emergency wording short-circuits to an escalation message
+- Returns a structured response with disclaimer
 
-Default API contract:
-- GET /health
+API contract:
+- GET /health (kb size, generation on/off)
+- GET /sources (source registry)
 - POST /ask
 
-POST /ask request:
-- question: string
-- patient_context: optional object
-
 POST /ask response:
-- answer: string
-- sources: array of retrieved passages
-- risk_flags: array of risk markers
-- confidence_note: qualitative confidence indicator
-- disclaimer: medical safety disclaimer
+- answer: string with [n] citation markers
+- mode: extractive | generated | safety | no_source
+- sources: array of citations (n, title, publisher, url, locator, passage, score)
+- risk_flags, confidence_note, disclaimer
 
 ## 4.2 backend
 
@@ -128,8 +129,8 @@ Planned responsibilities:
 ## 6. Local Setup
 
 Prerequisites:
-- Python 3.10+
-- Node.js 18+ (for backend/frontend once scaffolded)
+- Python 3.10-3.13 (tested on 3.12)
+- Node.js 20.19+ or 22.12+ (Vite 8)
 - pip and virtual environment support
 
 Initial clone/workspace setup:
@@ -148,8 +149,9 @@ From KDEDS_LLM directory:
 2. Install dependencies
 - pip install -r requirements.txt
 
-3. Build retrieval index
+3. Validate the knowledge base
 - python -m src.build_index
+- pip install -r requirements-dev.txt && pytest
 
 4. Start API server
 - uvicorn src.api:app --reload --port 8010

@@ -3,51 +3,36 @@
 Kidney-domain LLM service for early detection decision support.
 
 ## What this module includes
-- Combined execution outline from all existing drafts
-- Retrieval + generation pipeline (MVP)
-- FastAPI service for backend integration
-- Safety guardrails and medical disclaimer behavior
-- Fine-tuning starter scripts for future upgrades
+- Verified knowledge base (`data/kb/`): paraphrased passages, each citing a registered source (`sources.json`)
+- Cited, extractive answers by default; optional generator guarded against hallucinated numbers
+- Emergency-symptom short-circuit and "no verified source" refusal
+- FastAPI service, tests, LoRA fine-tuning starter (dataset built from the KB)
 
-## Quick start (Windows PowerShell)
-Requires Python `3.10-3.12` (Python 3.14 is not supported by PyTorch yet).
+## Quick start
+Python 3.10-3.13 (tested on 3.12).
 
-1. Create and activate virtual environment:
-
-```powershell
-py -3.11 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-2. Install dependencies:
-
-```powershell
+```bash
+python -m venv .venv && source .venv/bin/activate      # Windows: .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+python -m src.build_index                                # validates KB and sources
+uvicorn src.api:app --port 8010
+curl -X POST localhost:8010/ask -H "Content-Type: application/json" -d '{"question":"What eGFR suggests kidney disease?"}'
 ```
 
-3. Build the retrieval index:
-
-```powershell
-python -m src.build_index
-```
-
-4. Start API:
-
-```powershell
-uvicorn src.api:app --reload --port 8010
-```
-
-5. Test query:
-
-```powershell
-Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8010/ask -ContentType "application/json" -Body '{"question":"What are early signs of CKD?"}'
-```
+Tests: `pip install -r requirements-dev.txt && pytest`
 
 ## Endpoints
-- `GET /health`
-- `POST /ask`
+- `GET /health`, `GET /sources`, `POST /ask` (see root README for the response shape)
+
+## Adding knowledge
+1. Open the source page, then add it to `data/kb/sources.json` (https URL, date retrieved).
+2. Add a short paraphrased passage to `data/kb/entries.json` citing that source id, with a `locator` (recommendation number) where one exists. One source per passage; never mix claims from two pages.
+3. `python -m src.build_index` fails on unknown sources, duplicates or uncited sources. Run `pytest`.
+
+## Optional generation / fine-tuning
+`pip install -r requirements-gen.txt`, set `USE_GENERATION=true` (model downloads from Hugging Face on first start). Generated text is only used if every `[n]` is valid and it adds no numbers beyond the cited passages; otherwise the extractive answer is returned. `python -m src.prepare_dataset` then `python -m src.fine_tune` builds a LoRA adapter.
 
 ## Notes
-- This service is decision support only.
-- Responses include a disclaimer and can return escalation guidance.
-- For production, replace the seed knowledge base with validated medical sources.
+- Decision support only, not a diagnosis. Sources are US/international guidance; BP and diet numbers differ between NIDDK/NKDEP and KDIGO and both are shown.
+- Re-check source pages periodically; guidance changes (`retrieved` dates are recorded).
+- Not tested here: real model downloads (Hugging Face was unreachable in the build sandbox). The generation and LoRA code was checked against the installed torch 2.15, transformers 5.24, peft 0.22 using tiny offline models.

@@ -6,7 +6,7 @@ This backend is the orchestration layer for KEDS. It exposes deterministic risk 
 - Local: http://127.0.0.1:4000
 
 ## Runtime Dependencies
-- Node.js 18+
+- Node.js 20+
 - Express 5
 - KDEDS_LLM service (optional for enhanced assessment output)
 
@@ -18,6 +18,7 @@ Defined in `.env` (sample in `.env.example`):
 - `NODE_ENV`: `development` or `production`
 - `LLM_SERVICE_URL`: LLM base URL (default `http://127.0.0.1:8010`)
 - `LLM_TIMEOUT_MS`: timeout for LLM calls in milliseconds (default `20000`)
+- `CORS_ORIGIN`: comma-separated allowed origins (unset = any)
 
 ## Start Instructions
 1. Install dependencies
@@ -212,7 +213,8 @@ Success Response (200):
       "lab:egfr_reduced"
     ],
     "llm_explanation": "Based on the profile, periodic kidney monitoring and clinician follow-up are recommended...",
-    "sources": ["chunk 1", "chunk 2"],
+    "answer_mode": "extractive",
+    "sources": [{ "n": 1, "title": "...", "publisher": "...", "url": "https://...", "locator": "", "passage": "..." }],
     "risk_flags": [],
     "confidence_note": "Moderate confidence: response grounded in retrieved context.",
     "disclaimer": "This response is educational decision support and not a diagnosis."
@@ -259,6 +261,9 @@ Validation Error Response (400): same schema as `POST /api/risk`.
   "request_path": "/api/assessment"
 }
 ```
+
+## Tests
+`npm test` (node:test, uses a stub LLM server).
 
 ## Optimization and Reliability Notes
 - Request payloads are validated and sanitized using `express-validator`.

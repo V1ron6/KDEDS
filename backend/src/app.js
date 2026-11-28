@@ -22,8 +22,16 @@ const __dirname = dirname(__filename);
 const homeTemplatePath = join(__dirname, "views", "index.html");
 const homeTemplate = readFileSync(homeTemplatePath, "utf8");
 
+const escapeHtml = (value) =>
+  String(value).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const fill = (template, values) =>
+  Object.entries(values).reduce(
+    (html, [key, value]) => html.split(key).join(escapeHtml(value)),
+    template
+  );
+
 app.use(helmet());
-app.use(cors());
+app.use(cors({ origin: env.corsOrigin }));
 app.use(express.json({ limit: "1mb" }));
 app.use(morgan("dev"));
 app.use(
@@ -38,17 +46,18 @@ app.use(
 app.get("/", async (req, res) => {
   const llm = await getLlmHealthStatus();
   const llmReachable = llm.reachable ? "reachable" : "unreachable";
-  const html = homeTemplate
-    .replace("__SERVER_STATUS__", "active")
-    .replace("__TIME__", new Date().toISOString())
-    .replace("__UPTIME__", String(Math.round(process.uptime())))
-    .replace("__NODE_ENV__", env.nodeEnv)
-    .replace("__LLM_STATUS__", llmReachable)
-    .replace("__LLM_STATUS_CLASS__", llm.reachable ? "ok" : "warn")
-    .replace("__LLM_STATUS_CODE__", String(llm.status_code ?? "n/a"))
-    .replace("__LLM_LATENCY__", String(llm.response_time_ms ?? "n/a"))
-    .replace("__LLM_URL__", llm.configured_url)
-    .replace("__LLM_ERROR__", llm.error ?? "none");
+  const html = fill(homeTemplate, {
+    __SERVER_STATUS__: "active",
+    __TIME__: new Date().toISOString(),
+    __UPTIME__: Math.round(process.uptime()),
+    __NODE_ENV__: env.nodeEnv,
+    __LLM_STATUS__: llmReachable,
+    __LLM_STATUS_CLASS__: llm.reachable ? "ok" : "warn",
+    __LLM_STATUS_CODE__: llm.status_code ?? "n/a",
+    __LLM_LATENCY__: llm.response_time_ms ?? "n/a",
+    __LLM_URL__: llm.configured_url,
+    __LLM_ERROR__: llm.error ?? "none",
+  });
 
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   res.status(200).send(html);
@@ -68,7 +77,7 @@ app.use((req, res) => {
 
 app.use((err, req, res, next) => {
   console.error(err);
-  const statusCode = Number(err?.statusCode) || 500;
+  const statusCode = Number(err?.statusCode || err?.status) || 500;
   res.status(statusCode).json({
     success: false,
     message: statusCode >= 500 ? "Unexpected server error" : err.message,

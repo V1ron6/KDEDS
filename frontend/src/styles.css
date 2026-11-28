@@ -255,3 +255,9 @@ input:focus {
     grid-template-columns: 1fr;
   }
 }
+
+.answer { white-space: pre-line; font-weight: 500; }
+.alert { background: rgba(220, 60, 60, 0.18); border: 1px solid rgba(220, 60, 60, 0.6); border-radius: 12px; padding: 12px 14px; font-weight: 600; }
+.sources { margin: 6px 0 0; padding-left: 20px; }
+.sources a { color: inherit; text-decoration: underline; }
+.sources small { opacity: 0.75; }

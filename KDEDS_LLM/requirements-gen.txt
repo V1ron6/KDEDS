@@ -1,0 +1,7 @@
+# Optional: abstractive summaries (USE_GENERATION=true) and LoRA fine-tuning.
+-r requirements.txt
+torch>=2.4        # tested 2.15.0
+transformers>=4.44  # tested 5.24.1
+datasets>=2.21      # tested 5.2.0
+peft>=0.12          # tested 0.22.0
+accelerate>=0.34  # tested 1.16.0

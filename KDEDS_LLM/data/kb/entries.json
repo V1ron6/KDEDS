@@ -1,0 +1,278 @@
+[
+ {
+  "id": "def-ckd",
+  "topic": "definition",
+  "source": "niddk-what-is-ckd",
+  "question": "What is chronic kidney disease?",
+  "text": "Chronic kidney disease (CKD) means the kidneys are damaged or structurally altered so they cannot filter blood effectively, and waste and excess fluid build up in the body. It usually develops gradually, although a sudden event can sometimes trigger it."
+ },
+ {
+  "id": "def-ckd-persistence",
+  "topic": "definition",
+  "source": "nkf-ckd",
+  "question": "How long must reduced kidney function last to count as CKD?",
+  "text": "An eGFR below 60 and/or a urine albumin-to-creatinine ratio (uACR) above 30 that persists for 3 months or more may indicate CKD."
+ },
+ {
+  "id": "early-no-symptoms",
+  "topic": "symptoms",
+  "source": "niddk-what-is-ckd",
+  "question": "Does early kidney disease cause symptoms?",
+  "text": "Early CKD often causes no symptoms, so blood and urine tests are often the only way to detect it. Advanced, long-lasting CKD usually cannot be reversed, but detecting it early allows steps to protect the kidneys."
+ },
+ {
+  "id": "symptoms-advanced",
+  "topic": "symptoms",
+  "source": "niddk-what-is-ckd",
+  "question": "What are the symptoms of chronic kidney disease?",
+  "text": "Swelling (edema) of the legs, feet or ankles can occur when the kidneys fail to remove extra fluid and salt, and is more common in advanced disease or when protein leaks into the urine. Advanced CKD may cause nausea, appetite loss, fatigue, sleep problems, trouble concentrating, changes in urination, foamy urine, itching or dry skin, weight loss, muscle cramps, and chest pain or shortness of breath."
+ },
+ {
+  "id": "symptoms-not-diagnostic",
+  "topic": "symptoms",
+  "source": "nkf-ckd",
+  "question": "Can symptoms such as fatigue or foamy urine confirm kidney disease?",
+  "text": "Possible CKD symptoms include foamy urine, changes in how often you urinate, itchy or dry skin, fatigue, nausea, reduced appetite and unintended weight loss. Symptoms alone cannot confirm CKD; testing is needed."
+ },
+ {
+  "id": "risk-factors-niddk",
+  "topic": "risk factors",
+  "source": "niddk-what-is-ckd",
+  "question": "What are the risk factors for chronic kidney disease?",
+  "text": "Risk factors include diabetes, high blood pressure, heart and blood vessel disease, a family history of kidney disease, older age, and a longer duration of diabetes, high blood pressure or heart disease. Higher rates of advanced kidney disease are reported among African American, Hispanic, American Indian, Native Hawaiian and Pacific Islander populations."
+ },
+ {
+  "id": "risk-factors-nkf",
+  "topic": "risk factors",
+  "source": "nkf-ckd",
+  "question": "Do obesity, smoking or past acute kidney injury raise kidney disease risk?",
+  "text": "Additional risk factors listed include heart failure, obesity, age over 60, past acute kidney injury, smoking or tobacco use, and heavy alcohol use."
+ },
+ {
+  "id": "other-causes",
+  "topic": "causes",
+  "source": "nkf-ckd",
+  "question": "What conditions other than diabetes and high blood pressure cause kidney disease?",
+  "text": "Other causes include glomerular diseases such as IgA nephropathy, inherited conditions such as polycystic kidney disease, autoimmune disease such as lupus nephritis, severe infections such as sepsis or hemolytic uremic syndrome, kidney cancer, kidney stones, long-lasting urinary tract infections and hydronephrosis."
+ },
+ {
+  "id": "leading-causes-failure",
+  "topic": "causes",
+  "source": "cdc-about-ckd",
+  "question": "What are the leading causes of kidney failure?",
+  "text": "Diabetes and high blood pressure are the leading causes of kidney failure, accounting for 2 in 3 new cases. Smoking can worsen kidney disease."
+ },
+ {
+  "id": "complications",
+  "topic": "complications",
+  "source": "niddk-what-is-ckd",
+  "question": "What complications can chronic kidney disease cause?",
+  "text": "Complications include heart and blood vessel disease (including stroke and heart attack), high blood pressure, anemia, mineral and bone disorders, metabolic acidosis, malnutrition, electrolyte imbalances (especially high potassium), and a higher risk of acute kidney injury."
+ },
+ {
+  "id": "tests-two",
+  "topic": "testing",
+  "source": "niddk-diagnosis",
+  "question": "What tests are used to check for kidney disease?",
+  "text": "Two tests are used: a blood test that estimates glomerular filtration rate (GFR) from the creatinine level, and a urine test for albumin, either a dipstick or a urine albumin-to-creatinine ratio (UACR). The same two tests are used to monitor people who already have kidney disease."
+ },
+ {
+  "id": "tests-nkf",
+  "topic": "testing",
+  "source": "nkf-ckd",
+  "question": "What do eGFR and uACR measure?",
+  "text": "The eGFR blood test estimates how well the kidneys remove waste and is calculated from the blood result, age and sex. The uACR urine test compares albumin to creatinine; a higher number can indicate kidney damage and greater risk. Both tests are needed for a full picture, and doctors may also order imaging (ultrasound, CT or MRI) or a kidney biopsy."
+ },
+ {
+  "id": "gfr-thresholds",
+  "topic": "testing",
+  "source": "niddk-diagnosis",
+  "question": "What eGFR value is normal and what value suggests kidney disease?",
+  "text": "A GFR of 60 or higher is in the normal range, and below 60 may indicate kidney disease. A GFR of 15 or lower indicates kidney failure, at which point most people need dialysis or a transplant."
+ },
+ {
+  "id": "uacr-thresholds",
+  "topic": "testing",
+  "source": "niddk-diagnosis",
+  "question": "What urine albumin (UACR) level suggests kidney damage?",
+  "text": "A UACR of 30 mg/g or less is normal and above 30 mg/g may indicate kidney disease. If albumin is found, the test may be repeated one or two more times to confirm."
+ },
+ {
+  "id": "who-to-test",
+  "topic": "screening",
+  "source": "niddk-diagnosis",
+  "question": "Who should be tested for kidney disease and how often?",
+  "text": "Because early kidney disease usually has no symptoms, testing is the only way to know how well the kidneys work. People with diabetes, high blood pressure, heart disease or a family history of kidney failure are at higher risk. People with diabetes should be checked every year; others at risk should ask a health care provider how often to be tested."
+ },
+ {
+  "id": "treatment-working",
+  "topic": "testing",
+  "source": "niddk-diagnosis",
+  "question": "How can I tell whether kidney disease treatment is working?",
+  "text": "Treatment appears to be working if GFR stays the same and urine albumin stays the same or falls."
+ },
+ {
+  "id": "prevalence-awareness",
+  "topic": "epidemiology",
+  "source": "cdc-about-ckd",
+  "question": "How common is chronic kidney disease and how many people know they have it?",
+  "text": "In the United States, over 1 in 7 adults (about 35.5 million) is estimated to have CKD, and as many as 9 in 10 people with CKD do not know they have it. About 40% of people with severely reduced kidney function who are not on dialysis are unaware of their CKD."
+ },
+ {
+  "id": "prevention-cdc",
+  "topic": "prevention",
+  "source": "cdc-about-ckd",
+  "question": "How can I protect my kidneys or slow kidney disease?",
+  "text": "Suggested steps: keep blood pressure below 140/90 mm Hg or the target your doctor sets; keep blood sugar in your target range if you have diabetes; be physically active and lose weight if needed; get tested regularly if at risk; work with a dietitian on a kidney-healthy eating plan if you have CKD; take medicines as prescribed and ask about ACE inhibitors and ARBs; quit smoking; and include a nephrologist on your care team."
+ },
+ {
+  "id": "monitoring-kdigo",
+  "topic": "monitoring",
+  "source": "kdigo-2024",
+  "locator": "Practice Points 2.1.1-2.1.5",
+  "question": "How often should kidney function and albuminuria be checked in CKD?",
+  "text": "KDIGO advises assessing albuminuria and GFR at least annually in people with CKD, and more often in higher-risk people when results will change management. A change in eGFR of more than 20% on repeat testing, or a doubling of ACR, warrants evaluation."
+ },
+ {
+  "id": "cystatin-c",
+  "topic": "testing",
+  "source": "kdigo-2024",
+  "locator": "Rec. 1.1.2.1, 1.2.2.1",
+  "question": "What is cystatin C and when is it used to estimate GFR?",
+  "text": "When cystatin C is available, KDIGO recommends using a combined creatinine-cystatin C equation (eGFRcr-cys) to assign the GFR category, particularly when the creatinine-based eGFR is likely to be less accurate and GFR will affect decisions."
+ },
+ {
+  "id": "acr-kdigo",
+  "topic": "testing",
+  "source": "kdigo-2024",
+  "locator": "Practice Point 1.3.1.2; Figure 48",
+  "question": "What ACR value confirms albuminuria?",
+  "text": "KDIGO treats an ACR of 30 mg/g (3 mg/mmol) or more as the threshold for confirming albuminuria, and an ACR of 300 mg/g (30 mg/mmol) or more as significant albuminuria."
+ },
+ {
+  "id": "bp-kdigo",
+  "topic": "blood pressure",
+  "source": "kdigo-2024",
+  "locator": "Rec. 3.4.1",
+  "question": "What blood pressure target does KDIGO suggest for people with CKD?",
+  "text": "KDIGO suggests a systolic blood pressure target below 120 mm Hg when tolerated, measured with a standardized office technique. Less intensive treatment may be appropriate with frailty, high fall risk, very limited life expectancy or symptomatic postural hypotension."
+ },
+ {
+  "id": "bp-nkdep",
+  "topic": "blood pressure",
+  "source": "nkdep-slow-progression",
+  "question": "What blood pressure goal applies in chronic kidney disease?",
+  "text": "The NKDEP guidance gives a target below 140/90 mm Hg, based on expert opinion because evidence was limited. It notes that the SPRINT trial found a systolic target below 120 mm Hg reduced cardiovascular events and death compared with 140 mm Hg, and that ACC/AHA define high blood pressure as 130/80 mm Hg or higher. If the goal is not met, review salt intake, diuretic regimen and medicine adherence."
+ },
+ {
+  "id": "rasi-kdigo",
+  "topic": "medicines",
+  "source": "kdigo-2024",
+  "locator": "Rec. 3.6.1-3.6.3; Practice Points 3.6.2, 3.6.4",
+  "question": "When are ACE inhibitors or ARBs recommended in kidney disease?",
+  "text": "KDIGO recommends starting an ACE inhibitor or ARB for people with CKD and severely increased albuminuria (with or without diabetes) and for moderately to severely increased albuminuria with diabetes; it suggests starting for moderately increased albuminuria without diabetes. Creatinine and potassium should be checked within 2 to 4 weeks of starting or increasing the dose, and treatment is continued unless creatinine rises by more than 30% within 4 weeks."
+ },
+ {
+  "id": "rasi-nkdep",
+  "topic": "medicines",
+  "source": "nkdep-slow-progression",
+  "question": "Why are ACE inhibitors and ARBs used and what should be monitored?",
+  "text": "ACE inhibitors and ARBs are first-line for patients with albuminuria; they slow CKD progression and reduce albuminuria. Potassium should be monitored for hyperkalemia, and a small, non-progressive creatinine rise after starting them may reflect a hemodynamic change rather than kidney decline."
+ },
+ {
+  "id": "sglt2-kdigo",
+  "topic": "medicines",
+  "source": "kdigo-2024",
+  "locator": "Rec. 3.7.1-3.7.3",
+  "question": "When are SGLT2 inhibitors recommended for kidney disease?",
+  "text": "KDIGO recommends an SGLT2 inhibitor for adults with type 2 diabetes, CKD and eGFR of 20 or more; for adults with eGFR of 20 or more and ACR of 200 mg/g or more, or with heart failure regardless of albuminuria. It suggests one for eGFR 20 to 45 with ACR below 200 mg/g."
+ },
+ {
+  "id": "statins-kdigo",
+  "topic": "medicines",
+  "source": "kdigo-2024",
+  "locator": "Rec. 3.15.1.1-3.15.1.3",
+  "question": "Should people with kidney disease take statins?",
+  "text": "KDIGO recommends a statin (or statin/ezetimibe) for adults aged 50 or older with CKD, and suggests statins for adults aged 18 to 49 with CKD who have specific additional risks."
+ },
+ {
+  "id": "glycemic-nkdep",
+  "topic": "diabetes",
+  "source": "nkdep-slow-progression",
+  "question": "What blood sugar target applies to people with diabetes and kidney disease?",
+  "text": "Standard diabetes guidance targets an A1C below 7%, but goals should be individualized: less stringent targets may suit older patients, those with severe hypoglycemia history or multiple comorbidities, while more intensive control may suit younger patients without those risks."
+ },
+ {
+  "id": "diet-kdigo",
+  "topic": "diet",
+  "source": "kdigo-2024",
+  "locator": "Rec. 3.3.1.1, 3.3.2.1; Practice Point 3.3.1",
+  "question": "What diet does KDIGO suggest for kidney disease?",
+  "text": "KDIGO suggests sodium intake below 2 g per day (about 5 g of sodium chloride) and protein of about 0.8 g/kg body weight per day for adults with GFR categories G3 to G5, while avoiding protein above 1.3 g/kg per day in adults at risk of progression. It favours plant-based foods over animal-based foods and limiting ultraprocessed foods."
+ },
+ {
+  "id": "diet-nkdep",
+  "topic": "diet",
+  "source": "nkdep-slow-progression",
+  "question": "Should I see a dietitian and how much salt and protein is advised?",
+  "text": "NKDEP guidance advises limiting sodium to 2,300 mg per day and protein to 0.8 g/kg per day, and referring patients to a dietitian knowledgeable about CKD for individualized medical nutrition therapy."
+ },
+ {
+  "id": "activity",
+  "topic": "lifestyle",
+  "source": "kdigo-2024",
+  "locator": "Rec. 3.2.2.1; Practice Point 3.2.2.2",
+  "question": "How much exercise is recommended with kidney disease?",
+  "text": "KDIGO recommends at least 150 minutes per week of moderate-intensity physical activity, or a level suited to cardiovascular tolerance, and avoiding sedentary behaviour."
+ },
+ {
+  "id": "nephrotoxins",
+  "topic": "medicines",
+  "source": "kdigo-2024",
+  "locator": "Practice Points 3.14.3, 4.1.1",
+  "question": "Are NSAID painkillers safe with kidney disease?",
+  "text": "KDIGO advises using potentially nephrotoxic medicines only after weighing benefits against harms, and for acute gout in CKD prefers low-dose colchicine or glucocorticoids over NSAIDs."
+ },
+ {
+  "id": "aki-definition",
+  "topic": "acute kidney injury",
+  "source": "nkf-aki",
+  "question": "What is acute kidney injury?",
+  "text": "Acute kidney injury (AKI) means the kidneys suddenly cannot clear waste from the blood. It usually develops within 48 hours but can take up to 7 days, and it replaces the older term acute renal failure."
+ },
+ {
+  "id": "aki-causes",
+  "topic": "acute kidney injury",
+  "source": "nkf-aki",
+  "question": "What causes acute kidney injury?",
+  "text": "AKI usually results from several factors together, and older adults are at higher risk. Causes include very low kidney blood flow, shock or very low blood pressure, major blood loss, sepsis, severe dehydration, severe vomiting or diarrhea, major surgery, severe burns, and kidney infection or stones. Medicines and substances such as certain antibiotics, ACE inhibitors, ARBs, diuretics, high-dose NSAIDs and iodine contrast dye raise risk, especially in combination with other factors."
+ },
+ {
+  "id": "aki-symptoms",
+  "topic": "acute kidney injury",
+  "source": "nkf-aki",
+  "question": "What are the signs of acute kidney injury?",
+  "text": "Possible signs include reduced or no urine, swelling of the legs, ankles or feet, fatigue, shortness of breath, confusion, high blood pressure, low appetite, nausea, flank pain, and chest pain or pressure; severe cases may involve seizures or coma. Some people have no symptoms and are found through routine testing."
+ },
+ {
+  "id": "aki-diagnosis-treatment",
+  "topic": "acute kidney injury",
+  "source": "nkf-aki",
+  "question": "How is acute kidney injury diagnosed and treated?",
+  "text": "Diagnosis uses history and medication review, blood tests (creatinine, eGFR, BUN, electrolytes), urine output tracking, urinalysis, imaging such as ultrasound, and occasionally a biopsy. Treatment depends on the cause and may include stopping problem medicines, IV or oral fluids, antibiotics for bacterial infection, a catheter for a blockage, and dialysis when needed, which is usually temporary. Most people need hospital monitoring."
+ },
+ {
+  "id": "aki-recovery",
+  "topic": "acute kidney injury",
+  "source": "nkf-aki",
+  "question": "What happens after acute kidney injury? Do I need follow-up?",
+  "text": "People who survive AKI have higher risks of chronic kidney disease, heart disease, stroke and future AKI. Follow-up kidney checks with the two simple tests (eGFR and uACR) are recommended, ideally within 3 months of finishing treatment."
+ },
+ {
+  "id": "lifestyle-nkdep",
+  "topic": "lifestyle",
+  "source": "nkdep-slow-progression",
+  "question": "Does smoking or inactivity affect kidney disease progression?",
+  "text": "NKDEP guidance advises stopping smoking, since smoking is linked to albuminuria, CKD progression, stroke and heart attack, and at least 20 to 30 minutes of physical activity daily, including aerobic and strength training."
+ }
+]

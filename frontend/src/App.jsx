@@ -60,8 +60,8 @@ export default function App() {
       symptoms,
       history,
       labs: {
-        egfr: Number(egfr),
-        uacr: Number(uacr),
+        ...(egfr.trim() !== "" && { egfr: Number(egfr) }),
+        ...(uacr.trim() !== "" && { uacr: Number(uacr) }),
       },
       demographics: {
         age: 45,
@@ -188,10 +188,39 @@ export default function App() {
               <span>Top factors</span>
               <strong>{(assessment.top_factors || []).join(", ") || "none"}</strong>
             </div>
+            {(assessment.risk_flags || []).some((f) => f.startsWith("emergency:")) && (
+              <div className="wide alert" role="alert">
+                Possible urgent symptoms detected. Seek emergency care now.
+              </div>
+            )}
             <div className="wide">
-              <span>LLM explanation</span>
-              <strong>{assessment.llm_explanation}</strong>
+              <span>Guidance ({assessment.answer_mode || "n/a"})</span>
+              <strong className="answer">{assessment.llm_explanation}</strong>
             </div>
+            <div className="wide">
+              <span>Verified sources</span>
+              {(assessment.sources || []).length === 0 && <strong>No verified source was used for this answer.</strong>}
+              <ol className="sources">
+                {(assessment.sources || []).map((src) => (
+                  <li key={src.n}>
+                    <a href={src.url} target="_blank" rel="noopener noreferrer">
+                      {src.title}
+                    </a>
+                    <small>
+                      {" "}
+                      {src.publisher}
+                      {src.locator ? `, ${src.locator}` : ""}
+                    </small>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            {assessment.confidence_note && (
+              <div className="wide">
+                <span>Note</span>
+                <strong>{assessment.confidence_note}</strong>
+              </div>
+            )}
             <div className="wide">
               <span>Disclaimer</span>
               <strong>{assessment.disclaimer}</strong>

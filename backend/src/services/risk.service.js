@@ -1,6 +1,7 @@
 const clamp01 = (value) => Math.max(0, Math.min(1, value));
 const normalizeToken = (value) => String(value || "").trim().toLowerCase();
 const toNumberOrNull = (value) => {
+  if (value === null || value === undefined || String(value).trim() === "") return null;
   const n = Number(value);
   return Number.isFinite(n) ? n : null;
 };
@@ -25,42 +26,42 @@ export const calculateRisk = (payload = {}) => {
 
   if (hasHistory("diabetes")) {
     score += 0.2;
-    factors.push("history:diabetes");
+    factors.push({ name: "history:diabetes", weight: 0.2 });
   }
 
   if (hasHistory("hypertension")) {
     score += 0.2;
-    factors.push("history:hypertension");
+    factors.push({ name: "history:hypertension", weight: 0.2 });
   }
 
   if (hasHistory("family_kidney_disease")) {
     score += 0.1;
-    factors.push("history:family_kidney_disease");
+    factors.push({ name: "history:family_kidney_disease", weight: 0.1 });
   }
 
   if (hasSymptom("ankle_swelling")) {
     score += 0.12;
-    factors.push("symptom:ankle_swelling");
+    factors.push({ name: "symptom:ankle_swelling", weight: 0.12 });
   }
 
   if (hasSymptom("fatigue")) {
     score += 0.08;
-    factors.push("symptom:fatigue");
+    factors.push({ name: "symptom:fatigue", weight: 0.08 });
   }
 
   if (hasSymptom("nocturia")) {
     score += 0.08;
-    factors.push("symptom:nocturia");
+    factors.push({ name: "symptom:nocturia", weight: 0.08 });
   }
 
   if (uacr !== null && uacr >= 30) {
     score += 0.18;
-    factors.push("lab:uacr_elevated");
+    factors.push({ name: "lab:uacr_elevated", weight: 0.18 });
   }
 
   if (egfr !== null && egfr < 60) {
     score += 0.22;
-    factors.push("lab:egfr_reduced");
+    factors.push({ name: "lab:egfr_reduced", weight: 0.22 });
   }
 
   const riskScore = clamp01(Number(score.toFixed(4)));
@@ -74,6 +75,9 @@ export const calculateRisk = (payload = {}) => {
   return {
     riskScore,
     riskLevel,
-    topFactors: factors.slice(0, 5),
+    topFactors: factors
+      .sort((a, b) => b.weight - a.weight)
+      .slice(0, 5)
+      .map((f) => f.name),
   };
 };

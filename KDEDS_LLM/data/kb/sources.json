@@ -1,0 +1,51 @@
+[
+  {
+    "id": "niddk-diagnosis",
+    "title": "Tests & Diagnosis for Chronic Kidney Disease",
+    "publisher": "NIDDK (US National Institutes of Health)",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis",
+    "retrieved": "2026-11-28"
+  },
+  {
+    "id": "niddk-what-is-ckd",
+    "title": "What Is Chronic Kidney Disease?",
+    "publisher": "NIDDK (US National Institutes of Health)",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+    "retrieved": "2026-11-28"
+  },
+  {
+    "id": "nkdep-slow-progression",
+    "title": "Slow Progression & Reduce Complications",
+    "publisher": "NIDDK National Kidney Disease Education Program (clinician guidance)",
+    "url": "https://www.niddk.nih.gov/health-information/communication-programs/nkdep/identify-manage-patients/manage-ckd/slow-progression-reduce-complications",
+    "retrieved": "2026-11-28"
+  },
+  {
+    "id": "cdc-about-ckd",
+    "title": "About Chronic Kidney Disease",
+    "publisher": "US Centers for Disease Control and Prevention",
+    "url": "https://www.cdc.gov/kidney-disease/about/index.html",
+    "retrieved": "2026-11-28"
+  },
+  {
+    "id": "nkf-ckd",
+    "title": "Chronic Kidney Disease (CKD)",
+    "publisher": "National Kidney Foundation",
+    "url": "https://www.kidney.org/kidney-topics/chronic-kidney-disease-ckd",
+    "retrieved": "2026-11-28"
+  },
+  {
+    "id": "nkf-aki",
+    "title": "Acute Kidney Injury (AKI)",
+    "publisher": "National Kidney Foundation",
+    "url": "https://www.kidney.org/kidney-topics/acute-kidney-injury-aki",
+    "retrieved": "2026-11-28"
+  },
+  {
+    "id": "kdigo-2024",
+    "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (summary of recommendations and practice points)",
+    "publisher": "KDIGO; Kidney International 2024;105(4S):S117-S314",
+    "url": "https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf",
+    "retrieved": "2026-11-28"
+  }
+]

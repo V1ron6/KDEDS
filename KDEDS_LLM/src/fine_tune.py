@@ -10,8 +10,10 @@ from peft import LoraConfig, get_peft_model
 
 
 BASE_MODEL = "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
-TRAIN_FILE = "data/processed/train.jsonl"
-OUTPUT_DIR = "models/kdeds_lora"
+from src.config import BASE_DIR
+
+TRAIN_FILE = str(BASE_DIR / "data/processed/train.jsonl")
+OUTPUT_DIR = str(BASE_DIR / "models/kdeds_lora")
 
 
 def load_training_dataset():

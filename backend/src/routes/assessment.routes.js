@@ -31,6 +31,7 @@ assessmentRouter.post("/", assessmentValidators, validateRequest, async (req, re
         risk_level: risk.riskLevel,
         top_factors: risk.topFactors,
         llm_explanation: llm.answer,
+        answer_mode: llm.mode || "unknown",
         sources: llm.sources || [],
         risk_flags: llm.risk_flags || [],
         confidence_note: llm.confidence_note || "",
